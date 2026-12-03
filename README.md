@@ -3,7 +3,23 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+## 👋 About Me
+
+I'm a **Data Analyst** who turns raw, messy data into clear insights that teams can act on. I work in **Python** and **Power BI** to clean data, find patterns, and build dashboards that answer real business questions. I'm also building my **machine learning** skills to move from describing what happened to predicting what's next.
+
+**What I bring**
+- 🔎 **Analysis:** data cleaning, exploratory analysis, and statistical thinking with Python (Pandas, NumPy)
+- 📊 **Reporting:** interactive Power BI dashboards built for non-technical stakeholders
+- 🤖 **Machine learning:** [models or techniques you've used, e.g. regression, classification] with scikit-learn
+- 💬 **Communication:** I explain findings in plain language, not jargon
+
+**Selected work**
+- [Project name]: [what problem it solved, what you used, and the result, ideally with a number]
+- [Project name]: [same format]
+
+**Open to:** [role titles, e.g. Data Analyst / BI Analyst] · [remote / on-site / location] · [full-time / contract]
+
+📫 **Let's talk:** farhananalyst74@gmail.com · [LinkedIn URL]
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
