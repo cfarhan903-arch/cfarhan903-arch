@@ -3,23 +3,24 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-## 👋 About Me
 
-I'm a **Data Analyst** who turns raw, messy data into clear insights that teams can act on. I work in **Python** and **Power BI** to clean data, find patterns, and build dashboards that answer real business questions. I'm also building my **machine learning** skills to move from describing what happened to predicting what's next.
+Entry-level **Data Analyst** with hands-on experience in Python, Pandas and machine learning. I turn raw, messy datasets into clear findings, from cleaning and exploration to modeling and visualization, and I explain results in plain language. I trained through the Full Stack AI & Data Science Program at NexSkill, alongside statistics coursework, and I build a project for everything I learn.
 
 **What I bring**
-- 🔎 **Analysis:** data cleaning, exploratory analysis, and statistical thinking with Python (Pandas, NumPy)
-- 📊 **Reporting:** interactive Power BI dashboards built for non-technical stakeholders
-- 🤖 **Machine learning:** [models or techniques you've used, e.g. regression, classification] with scikit-learn
-- 💬 **Communication:** I explain findings in plain language, not jargon
+- 🔎 **Analysis:** data cleaning, exploratory analysis and group-level summaries with Python (Pandas, NumPy)
+- 📊 **Visualization & reporting:** Seaborn and Matplotlib charts, Power BI dashboards
+- 🤖 **Machine learning:** classification models in scikit-learn, with train/test splits, feature scaling and model comparison
+- 🌐 **Data collection:** web scraping with BeautifulSoup and Selenium
+- 💬 **Communication:** I explain findings to non-technical audiences
 
 **Selected work**
-- [Project name]: [what problem it solved, what you used, and the result, ideally with a number]
-- [Project name]: [same format]
+- 🩺 [Heart Disease Risk Prediction](https://github.com/cfarhan903-arch/full-stack-ai-learning/blob/main/Heart_Disease_Prediction.py): Cleaned and encoded a clinical dataset of 918 patients (11 features), then trained and compared four classifiers on a stratified 80/20 split. Logistic regression performed best at about 90% test accuracy, ahead of random forest and gradient boosting (89% each) and a decision tree (81%). The simplest model won. *(Educational project on a public dataset.)*
+- 🧹 [Data Cleaning & EDA with Pandas](https://github.com/cfarhan903-arch/full-stack-ai-learning/tree/main/Pandas-Projects): Explored and cleaned four datasets (startup investment, real estate sales, USA real estate, fast food), covering missing values, duplicates and group-level summaries such as valuation by industry.
+- 🕷️ [Web Scraping](https://github.com/cfarhan903-arch/full-stack-ai-learning/tree/main/Web-Scraping): Scrapers built with BeautifulSoup and Selenium to collect structured data from live websites.
 
-**Open to:** [role titles, e.g. Data Analyst / BI Analyst] · [remote / on-site / location] · [full-time / contract]
+**Open to:** Junior / Entry-level Data Analyst · BI Analyst · Junior Data Scientist roles · Remote or hybrid · Full-time or internship
 
-📫 **Let's talk:** farhananalyst74@gmail.com · [LinkedIn URL]
+📫 **Let's talk:** farhananalyst74@gmail.com · [LinkedIn](https://linkedin.com/in/muhammad-farhan-chauhan-214052415)
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
